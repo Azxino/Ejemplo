@@ -1,6 +1,62 @@
-vales monda ...
-
+pasos para utilizar git and github
 1 git init 
 2 git add .
 3 git commit -m "mi primer cargue"
+4 git remote add origin https://github.com/Azxino/Ejemplo.git
+5 git push -u origin master
+
+---------
+# Crear un directorio para el proyecto y entrar en él
+# Inicializar un repositorio Git
+git init
+
+# Configurar tu nombre y correo electrónico globalmente (si no lo has hecho)
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu-email@ejemplo.com"
+
+# Crear archivos de proyecto
+touch README.md
+echo "# Mi proyecto" > README.md
+
+# Añadir los archivos al área de preparación
+git add .
+
+# Hacer el primer commit
+git commit -m "Primer commit"
+
+# Crear un repositorio en GitHub (o en tu servicio de Git remoto preferido)
+
+# Conectar tu repositorio local con el repositorio remoto de GitHub
+git remote add origin https://github.com/usuario/nombre-del-proyecto.git
+
+# Subir los archivos al repositorio remoto
+git push -u origin master  # O `git push -u origin main` si usas la rama main
+
+------------
+# Crear una nueva rama para tu tarea o nueva funcionalidad
+git checkout -b nombre-de-la-nueva-rama
+
+# Realizar cambios en tus archivos y añadirlos al área de preparación
+git add .
+
+# Hacer un commit con los cambios realizados
+git commit -m "Descripción de los cambios o funcionalidad añadida"
+
+# Subir los cambios a tu nueva rama en GitHub
+git push -u origin nombre-de-la-nueva-rama
+
+# Verificar las ramas locales
+git branch
+
+# Verificar las ramas remotas
+git branch -r
+
+# Volver a la rama principal (master o main)
+git checkout master  # O `git checkout main` si usas la rama main
+
+# Fusionar la rama de trabajo con la rama principal (master o main)
+git merge nombre-de-la-nueva-rama
+
+# Subir los cambios fusionados a GitHub
+git push origin master  # O `git push origin main` si usas la rama main
 
